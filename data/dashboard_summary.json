@@ -22,22 +22,22 @@
   {
     "label": "Waiver / FA Pickups",
     "metric": "waiver_pickups",
-    "value": 78
+    "value": 81
   },
   {
     "label": "League Cap Charges",
     "metric": "league_payroll",
-    "value": 6606.0
+    "value": 6621.0
   },
   {
     "label": "League Dead Cap",
     "metric": "league_dead_cap",
-    "value": 331.0
+    "value": 366.0
   },
   {
     "label": "League FAAB Remaining",
     "metric": "league_faab",
-    "value": 148.0
+    "value": 147.0
   },
   {
     "label": "Teams Over Soft Cap",
