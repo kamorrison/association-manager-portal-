@@ -86,6 +86,20 @@
   {
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6577",
+    "player_key": "herbert_jones",
+    "player_name": "Herbert Jones",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "boston_bombers",
+    "team_name": "Boston Bombers",
+    "timestamp": "12/06/2026 04:20 AM",
+    "transaction_id": "478.l.11097.tr.222",
+    "yahoo_team_id": "478.l.11097.t.3"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.6406",
     "player_key": "aaron_nesmith",
     "player_name": "Aaron Nesmith",
@@ -114,6 +128,20 @@
   {
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6275",
+    "player_key": "caleb_martin",
+    "player_name": "Caleb Martin",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "brooklyn_phoeniks",
+    "team_name": "Brooklyn Phoeniks",
+    "timestamp": "12/04/2026 04:22 AM",
+    "transaction_id": "478.l.11097.tr.219",
+    "yahoo_team_id": "478.l.11097.t.4"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.6577",
     "player_key": "herbert_jones",
     "player_name": "Herbert Jones",
@@ -137,6 +165,20 @@
     "team_name": "Brooklyn Phoeniks",
     "timestamp": "11/08/2026 04:25 AM",
     "transaction_id": "478.l.11097.tr.171",
+    "yahoo_team_id": "478.l.11097.t.4"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6017",
+    "player_key": "mo_bamba",
+    "player_name": "Mo Bamba",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "brooklyn_phoeniks",
+    "team_name": "Brooklyn Phoeniks",
+    "timestamp": "12/04/2026 04:22 AM",
+    "transaction_id": "478.l.11097.tr.218",
     "yahoo_team_id": "478.l.11097.t.4"
   },
   {
@@ -277,6 +319,20 @@
     "team_name": "Flint Tropics",
     "timestamp": "10/25/2026 04:17 AM",
     "transaction_id": "478.l.11097.tr.111",
+    "yahoo_team_id": "478.l.11097.t.16"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6218",
+    "player_key": "kevin_porter_jr",
+    "player_name": "Kevin Porter Jr.",
+    "salary_2026": "5",
+    "source": "Yahoo Fantasy API",
+    "team_id": "flint_tropics",
+    "team_name": "Flint Tropics",
+    "timestamp": "12/04/2026 04:22 AM",
+    "transaction_id": "478.l.11097.tr.220",
     "yahoo_team_id": "478.l.11097.t.16"
   },
   {
@@ -507,8 +563,8 @@
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.5482",
-    "player_key": "bobby_portis_jr",
-    "player_name": "Bobby Portis Jr.",
+    "player_key": "bobby_portis",
+    "player_name": "Bobby Portis",
     "salary_2026": "1",
     "source": "Yahoo Fantasy API",
     "team_id": "gotham_great_danes",
