@@ -17,7 +17,7 @@
   {
     "label": "Players Under Contract",
     "metric": "players_under_contract",
-    "value": 201
+    "value": 200
   },
   {
     "label": "Waiver / FA Pickups",
@@ -32,7 +32,7 @@
   {
     "label": "League Dead Cap",
     "metric": "league_dead_cap",
-    "value": 374.0
+    "value": 375.0
   },
   {
     "label": "League FAAB Remaining",

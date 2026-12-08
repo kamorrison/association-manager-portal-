@@ -420,12 +420,12 @@
     "warning_count": 0
   },
   {
-    "active_roster_payroll": 398.0,
+    "active_roster_payroll": 397.0,
     "auction_eligible": "Yes",
     "bird_rights_used": "No",
     "cap_space": -5.0,
     "current_payroll": 403.0,
-    "dead_cap_total": 5.0,
+    "dead_cap_total": 6.0,
     "error_count": 0,
     "faab_budget": 0,
     "faab_spent": 5.0,
@@ -438,7 +438,7 @@
     "notes": "",
     "over_soft_cap_amount": 5.0,
     "projected_keeper_salary": 173.0,
-    "roster_count": 13,
+    "roster_count": 12,
     "selected_keeper_count": 6,
     "soft_cap_room": -5.0,
     "team_id": "titanes_de_san_juan",

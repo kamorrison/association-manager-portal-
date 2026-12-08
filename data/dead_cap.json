@@ -926,6 +926,20 @@
   {
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.5858",
+    "player_key": "dillon_brooks",
+    "player_name": "Dillon Brooks",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "titanes_de_san_juan",
+    "team_name": "Titanes de San Juan",
+    "timestamp": "12/07/2026 06:09 AM",
+    "transaction_id": "478.l.11097.tr.223",
+    "yahoo_team_id": "478.l.11097.t.14"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.5464",
     "player_key": "kristaps_porzingis",
     "player_name": "Kristaps Porzi\u0146\u0123is",
