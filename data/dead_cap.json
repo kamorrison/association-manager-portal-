@@ -563,8 +563,8 @@
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.5482",
-    "player_key": "bobby_portis",
-    "player_name": "Bobby Portis",
+    "player_key": "bobby_portis_jr",
+    "player_name": "Bobby Portis Jr.",
     "salary_2026": "1",
     "source": "Yahoo Fantasy API",
     "team_id": "gotham_great_danes",
@@ -725,6 +725,20 @@
     "team_name": "NY Knickerbockers",
     "timestamp": "10/30/2026 04:25 AM",
     "transaction_id": "478.l.11097.tr.126",
+    "yahoo_team_id": "478.l.11097.t.11"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6216",
+    "player_key": "jordan_poole",
+    "player_name": "Jordan Poole",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "ny_knickerbockers",
+    "team_name": "NY Knickerbockers",
+    "timestamp": "12/09/2026 04:22 AM",
+    "transaction_id": "478.l.11097.tr.224",
     "yahoo_team_id": "478.l.11097.t.11"
   },
   {

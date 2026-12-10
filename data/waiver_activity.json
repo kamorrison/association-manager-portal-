@@ -1,6 +1,26 @@
 [
   {
     "dead_cap_added": "1",
+    "dropped_players": "Jordan Poole",
+    "faab_used": "0",
+    "nba_team": "UTA",
+    "pickup_source": "Waiver",
+    "player_id": "478.p.10122",
+    "player_key": "brice_sensabaugh",
+    "player_name": "Brice Sensabaugh",
+    "player_value": "1",
+    "positions": "SG,SF,PF",
+    "source": "Yahoo Fantasy API",
+    "team_id": "ny_knickerbockers",
+    "team_name": "NY Knickerbockers",
+    "timestamp": "12/09/2026 04:22 AM",
+    "transaction_id": "478.l.11097.tr.224",
+    "transaction_type": "add/drop",
+    "ufa_value": "0",
+    "value_source": "Waiver/free-agent minimum"
+  },
+  {
+    "dead_cap_added": "1",
     "dropped_players": "Herbert Jones",
     "faab_used": "0",
     "nba_team": "TOR",
@@ -521,7 +541,7 @@
   },
   {
     "dead_cap_added": "1",
-    "dropped_players": "Bobby Portis",
+    "dropped_players": "Bobby Portis Jr.",
     "faab_used": "0",
     "nba_team": "IND",
     "pickup_source": "Waiver",
