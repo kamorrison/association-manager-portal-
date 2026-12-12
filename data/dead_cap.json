@@ -184,6 +184,20 @@
   {
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6701",
+    "player_key": "ousmane_dieng",
+    "player_name": "Ousmane Dieng",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "brooklyn_phoeniks",
+    "team_name": "Brooklyn Phoeniks",
+    "timestamp": "12/11/2026 04:27 PM",
+    "transaction_id": "478.l.11097.tr.231",
+    "yahoo_team_id": "478.l.11097.t.4"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.6753",
     "player_key": "keon_ellis",
     "player_name": "Keon Ellis",
@@ -235,6 +249,20 @@
     "team_name": "Flint Tropics",
     "timestamp": "11/25/2026 04:28 AM",
     "transaction_id": "478.l.11097.tr.208",
+    "yahoo_team_id": "478.l.11097.t.16"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6595",
+    "player_key": "charles_bassey",
+    "player_name": "Charles Bassey",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "flint_tropics",
+    "team_name": "Flint Tropics",
+    "timestamp": "12/11/2026 03:59 AM",
+    "transaction_id": "478.l.11097.tr.228",
     "yahoo_team_id": "478.l.11097.t.16"
   },
   {
@@ -408,6 +436,20 @@
   {
     "charge_type": "Waived salary",
     "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.6450",
+    "player_key": "paul_reed",
+    "player_name": "Paul Reed",
+    "salary_2026": "1",
+    "source": "Yahoo Fantasy API",
+    "team_id": "flint_tropics",
+    "team_name": "Flint Tropics",
+    "timestamp": "12/11/2026 03:59 AM",
+    "transaction_id": "478.l.11097.tr.226",
+    "yahoo_team_id": "478.l.11097.t.16"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
     "player_id": "478.p.6171",
     "player_key": "rui_hachimura",
     "player_name": "Rui Hachimura",
@@ -487,6 +529,20 @@
     "team_name": "Frankfurt 17ers",
     "timestamp": "10/25/2026 04:17 AM",
     "transaction_id": "478.l.11097.tr.107",
+    "yahoo_team_id": "478.l.11097.t.7"
+  },
+  {
+    "charge_type": "Waived salary",
+    "notes": "Salary remains on the dropping team's cap until moved by trade.",
+    "player_id": "478.p.4472",
+    "player_key": "brook_lopez",
+    "player_name": "Brook Lopez",
+    "salary_2026": "12",
+    "source": "Yahoo Fantasy API",
+    "team_id": "frankfurt_17ers",
+    "team_name": "Frankfurt 17ers",
+    "timestamp": "12/11/2026 03:59 AM",
+    "transaction_id": "478.l.11097.tr.225",
     "yahoo_team_id": "478.l.11097.t.7"
   },
   {
